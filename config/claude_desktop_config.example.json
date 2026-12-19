@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "filmcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\FilmCraft\\filmcraft-cli.exe",
+      "args": ["mcp", "--bridge", "127.0.0.1:9876"],
+      "env": {
+        "FILMCRAFT_CONTROL_TOKEN": "REPLACE_WITH_YOUR_64_HEX_TOKEN"
+      }
+    },
+    "effectcraft": {
+      "command": "C:\\Program Files\\ArtCraft\\EffectCraft\\effectcraft-cli.exe",
+      "args": ["mcp", "--bridge", "9877"]
+    }
+  }
+}
